@@ -1,5 +1,12 @@
 # What changed
 
+## 1.9.53 - Studio 0.40.1: tower skirt and solid first layer, scrolling G-code, full-height model window
+
+No Klipper macro or machine value changes. **Not yet run on the machine:** checks TW1-TW4 in Studio `docs/testing.md`.
+- **Material tower:** both tests print two skirt loops (about 3 mm out from the part) before the first layer. The temperature tower's first layer is now solid inside its ring, so it holds on a plate with weak adhesion.
+- **G-code in wizards:** the shown G-code scrolls inside its box (shared component, so every wizard); in the Material tower wizard the send button sits right under it.
+- **Dashboard:** the model (hologram) window is as tall as the camera picture, so it isn't cut off when the camera is zoomed in. The progress animation stall is not investigated yet.
+
 ## 1.9.52 - Studio 0.40.0: process chains (print, then laser) on one sheet
 
 No Klipper macro or machine value changes. **Not yet run on the machine:** the checks CH1-CH19 in Studio `docs/testing.md` are open, and **travel lifts must not be used on a real job until CH14 passes.**
